@@ -1,0 +1,13 @@
+# binaries
+*.exe
+/bin/
+/wallet
+/wallet-linux
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# local env files
+.env
